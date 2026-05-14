@@ -1,0 +1,53 @@
+============================
+ CUBE GAME — README
+============================
+
+Welkom bij Cube Game, een remake van Simon Tatham's Cube puzzel.
+Gemaakt door: Mats Verlinden, Dries Ramakers & Yaron Vranckx
+
+
+----------------------------
+ VEREISTEN
+----------------------------
+
+
+De volgende Julia-pakketten worden automatisch geïnstalleerd bij het opstarten:
+
+  GLMakie, FileIO, ImageIO, Images,
+  Observables, Serialization, GeometryBasics, LinearAlgebra
+
+
+----------------------------
+ OPSTARTEN
+----------------------------
+
+1. Open een terminal in de map met de spelbestanden.
+2. Run het volgende bestand in de julia REPL:
+
+     include("start_cube.jl")
+
+
+Het spel installeert ontbrekende pakketten automatisch en opent daarna het startscherm.
+
+
+----------------------------
+ SPELBESTANDEN
+----------------------------
+
+  start_cube.jl  — Startpunt (enkel dit bestand uitvoeren)
+  UI1.jl         — Startscherm & instellingen
+  UI2.jl         — Speelscherm
+  UI3.jl         — Eindscherm
+  logica.jl      — Spellogica
+  logo_180POL.jpeg — Logo 
+  (vereist in dezelfde map)
+
+! Check dat de bestandsnamen overeen komen met deze !
+
+----------------------------
+ SPEL AFSLUITEN
+----------------------------
+
+Druk op 'Q' of 'Escape' om het spel op elk moment af te sluiten.
+
+
